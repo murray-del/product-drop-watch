@@ -117,5 +117,12 @@
     "created_at": "2026-10-13T15:49:41+01:00",
     "sold_out_detected_at": "2026-11-21T23:22:12.792871+00:00",
     "minutes_to_sell": 56672.5
+  },
+  {
+    "id": 7061524971692,
+    "name": "The Raid 2 (Steelbook)",
+    "created_at": "2021-11-07T17:07:01+00:00",
+    "sold_out_detected_at": "2026-12-03T02:19:12.280595+00:00",
+    "minutes_to_sell": 2665992.2
   }
 ]
